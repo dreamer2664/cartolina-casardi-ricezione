@@ -1,0 +1,3 @@
+[build]
+  publish = "."
+# Static files only. No build command, functions, forms, database or paid add-ons.
