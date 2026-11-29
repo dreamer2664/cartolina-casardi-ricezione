@@ -16,8 +16,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 3363,
-      "sha256": "6f87f789c973f6da09e46a7116b1942e4c948d2bd018b2bdab846f939c4da334"
+      "bytes": 3767,
+      "sha256": "d9294bc8584133602875d06a156b70337bd821dd28b1c1b1e43ec1a92bddc712"
     },
     {
       "path": "SOURCES_AND_LICENSES.md",
@@ -41,8 +41,8 @@
     },
     {
       "path": "routing.json",
-      "bytes": 99,
-      "sha256": "e28e73eabec4b3c997d315c1bcb81edefc288bff1765d78bea2b34c8a413b7af"
+      "bytes": 131,
+      "sha256": "4aea3c24b3412e1f8a5bb66be262d417fcd842f5fab1fdab0ae4da093faa7498"
     },
     {
       "path": "v1/composition.js",
